@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
+    bucket = "seir-wk11-terraform-state-2026""
     key          = "wk11/run03/terraform.tfstate"
     region       = "us-east-2"
     use_lockfile = true
